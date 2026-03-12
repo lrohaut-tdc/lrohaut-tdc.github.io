@@ -1,0 +1,22 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
+  ],
+  "id": "did:web:lrohaut-tdc.github.io",
+  "assertionMethod": [
+    {
+      "id": "did:web:lrohaut-tdc.github.io#7dd38c9fb2c6dd3ff213cb2bcdb273474d8786a68c92e6f3f9156556f7564eca",
+      "type": "JsonWebKey2020",
+      "controller": "did:web:lrohaut-tdc.github.io",
+      "publicKeyJwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "NuGlVfRILoDseNf9Oz6ld5HiD4F1YkV2rpteR8rOBbM=",
+        "y": "PtXRkZWkowSn_UsdGadDYtI301yYuPI8Ht-TPrHqaG8=",
+        "kid": "7dd38c9fb2c6dd3ff213cb2bcdb273474d8786a68c92e6f3f9156556f7564eca",
+        "alg": "ES256"
+      }
+    }
+  ]
+}
